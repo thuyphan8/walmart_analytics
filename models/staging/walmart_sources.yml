@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: walmart_raw
+    database: WALMART
+    schema: RAW
+    tables:
+      - name: STORE_RAW
+      - name: DEPARTMENT_RAW
+      - name: FACT_RAW
